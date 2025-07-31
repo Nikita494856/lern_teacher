@@ -713,15 +713,15 @@ param_grid = [
     # DecisionTreeClassifier()
     {
         'models': [DecisionTreeClassifier(random_state=RANDOM_STATE)],
-        'models__max_depth': range(2, 5),
-        'models__max_features': range(2, 5),
+        'models__max_depth': range(2, 11),
+        'models__max_features': range(2, 11),
         'preprocessor__num': [StandardScaler(), MinMaxScaler(), 'passthrough']  
     },
     
     # KNeighborsClassifier() 
     {
         'models': [KNeighborsClassifier()],
-        'models__n_neighbors': range(2, 5),
+        'models__n_neighbors': range(2, 11),
         'preprocessor__num': [StandardScaler(), MinMaxScaler(), 'passthrough']   
     },
 
@@ -732,13 +732,13 @@ param_grid = [
             solver='liblinear', 
             penalty='l1'
         )],
-        'models__C': range(1, 5),
+        'models__C': range(1, 11),
         'preprocessor__num': [StandardScaler(), MinMaxScaler(), 'passthrough']  
     },
     #  SVC()
     {
      'models': [SVC(random_state=RANDOM_STATE, kernel='poly')],
-       'models__degree': range(2, 3),
+       'models__degree': range(2, 11),
        'preprocessor__num': [StandardScaler(), MinMaxScaler(), 'passthrough']
     }
 ]
