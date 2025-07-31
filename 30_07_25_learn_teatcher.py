@@ -725,16 +725,6 @@ param_grid = [
         'preprocessor__num': [StandardScaler(), MinMaxScaler(), 'passthrough']   
     },
 
-    # LogisticRegression()
-    {
-        'models': [LogisticRegression(
-            random_state=RANDOM_STATE, 
-            solver='liblinear', 
-            penalty='l1'
-        )],
-        'models__C': range(1, 11),
-        'preprocessor__num': [StandardScaler(), MinMaxScaler(), 'passthrough']  
-    },
     #  SVC()
     {
      'models': [SVC(random_state=RANDOM_STATE, kernel='poly')],
